@@ -1,0 +1,8 @@
+{
+	"appId": "com.housekeeping.app",
+	"appName": "Housekeeping Reporting",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}
