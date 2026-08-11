@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Housekeeping Reporting</string>
+    <string name="title_activity_main">Housekeeping Reporting</string>
+    <string name="package_name">com.housekeeping.app</string>
+    <string name="custom_url_scheme">com.housekeeping.app</string>
+</resources>
